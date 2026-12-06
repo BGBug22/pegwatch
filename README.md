@@ -2,6 +2,8 @@
 
 **▶ Live Demo: https://bgbug22.github.io/pegwatch/** (interactive, snapshot of real CoinGecko API data for all 11 assets, no API key needed)
 
+**▶ Narrated demo video (2:15, English voice-over): https://youtu.be/_TTHwto1N7U**
+
 **Peg-health analytics and a media-ready daily digest for pegged long-tail assets on Solana.**
 
 PegWatch answers one question for 11 Solana assets that are supposed to track something else: *how far from the peg do they really trade on-chain, right now and over the last 90 days?* It covers tokenized stocks (SPYx, TSLAx, NVDAx), liquid staking tokens (jitoSOL, mSOL, bSOL, jupSOL) and long-tail stablecoins (PYUSD, USDS, USDY, EURC), and turns the result into a dashboard, an analytics article, an X thread draft and a shareable summary card.
