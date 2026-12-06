@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PegWatch · Solana peg health (Live Demo, snapshot data)</title>
+<meta name="description" content="Peg-health analytics and a media-ready daily digest for pegged long-tail Solana assets. Data by CoinGecko API.">
+<meta name="pegwatch-data" content="static">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230ea5e9'/%3E%3Cpath d='M5 17h5l3-8 5 14 3-6h6' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0ea5e9"/><path d="M5 17h5l3-8 5 14 3-6h6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PegWatch</span></a>
+    <nav class="tabs" aria-label="Views">
+      <a href="#/" data-tab="map">Health Map</a>
+      <a href="#/digest" data-tab="digest">Daily Media Digest</a>
+    </nav>
+    <div class="meta"><span id="mode" class="badge">…</span><span id="stamp" class="stamp"></span></div>
+  </div>
+</header>
+<div id="banner" class="banner" hidden></div>
+<main id="app" class="wrap" aria-live="polite"><p class="loading">Loading peg data…</p></main>
+<footer class="foot wrap">
+  <a class="cg" href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Powered by CoinGecko API</a>
+  <span>Market and on-chain DEX data by CoinGecko API. Solana links: Solscan, GeckoTerminal. Analytics only, not financial advice.</span>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

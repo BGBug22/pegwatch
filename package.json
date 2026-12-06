@@ -1,0 +1,18 @@
+{
+  "name": "pegwatch",
+  "version": "0.1.0",
+  "description": "PegWatch — peg-health analytics and a media-ready daily digest for pegged long-tail Solana assets (tokenized stocks, liquid staking tokens, long-tail stablecoins). Powered by CoinGecko API.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "pegwatch": "bin/pegwatch.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node bin/pegwatch.js serve",
+    "digest": "node bin/pegwatch.js digest",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs",
+    "scan": "node scripts/scan-secrets.mjs",
+    "snapshot": "node scripts/record-snapshot.mjs",
+    "demo": "node scripts/build-demo.mjs"
+  }
+}
