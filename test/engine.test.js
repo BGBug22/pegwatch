@@ -64,9 +64,9 @@ test('pool filter: only direct pools are core; USDS headline is not dragged by t
     assert.equal(a.pools.filter((p) => p.primary).length, 1, a.symbol);
   }
   const usds = by('USDS');
-  assert.ok(Math.abs(usds.spread.coreMedianBps - -10.5) < 0.1);
+  assert.ok(Math.abs(usds.spread.coreMedianBps - 2.1) < 0.1);
   assert.ok(Math.abs(usds.spread.naiveAllPoolsMedianBps - -33.0) < 0.1);
-  assert.equal(by('jupSOL').spread.promotedThinPool, true);
+  assert.equal(by('jupSOL').spread.promotedThinPool, false);
 });
 
 test('reference models: stocks/EURC skip wicks, LST/USDY use a trend, USD stables use 1.00', () => {
@@ -78,15 +78,15 @@ test('reference models: stocks/EURC skip wicks, LST/USDY use a trend, USD stable
   assert.ok(Math.abs(by('EURC').reference.price - report.fx.eurusd) < 1e-9);
 });
 
-test('known numbers of the recorded day (2026-12-06 08:23 UTC) are reproduced', () => {
+test('known numbers of the recorded day (2026-12-14 03:31 UTC) are reproduced', () => {
   const r1 = (x) => Math.round(x * 10) / 10;
-  assert.equal(r1(by('SPYx').spread.coreMedianBps), 104.0); assert.equal(by('SPYx').status, 'stress');
-  assert.equal(r1(by('NVDAx').spread.coreMedianBps), 44.8); assert.equal(by('NVDAx').status, 'watch');
-  assert.equal(r1(by('PYUSD').spread.coreMedianBps), -5.0);
+  assert.equal(r1(by('SPYx').spread.coreMedianBps), 101.6); assert.equal(by('SPYx').status, 'stress');
+  assert.equal(r1(by('NVDAx').spread.coreMedianBps), 32.0); assert.equal(by('NVDAx').status, 'watch');
+  assert.equal(r1(by('PYUSD').spread.coreMedianBps), 23.1);
   const m = by('mSOL').history.stats;
-  assert.equal(m.maxWickDev.date, '2026-12-04'); assert.equal(r1(m.maxWickDev.bps), -397.2); assert.equal(r1(m.maxCloseDev.bps), -25.0); assert.equal(m.daysOffPeg, 1);
-  assert.equal(by('SPYx').history.stats.daysOffPeg, 60); assert.equal(by('jitoSOL').history.stats.daysOffPeg, 0);
-  assert.deepEqual(report.categories.map((c) => c.status), ['stress', 'ok', 'ok']);
+  assert.equal(m.maxWickDev.date, '2026-12-04'); assert.equal(r1(m.maxWickDev.bps), -393.8); assert.equal(r1(m.maxCloseDev.bps), -21.5); assert.equal(m.daysOffPeg, 1);
+  assert.equal(by('SPYx').history.stats.daysOffPeg, 63); assert.equal(by('jitoSOL').history.stats.daysOffPeg, 0);
+  assert.deepEqual(report.categories.map((c) => c.status), ['stress', 'ok', 'watch']);
 });
 
 test('missing data becomes "unavailable", never a made-up number', async () => {
@@ -106,7 +106,7 @@ test('missing data becomes "unavailable", never a made-up number', async () => {
   assert.equal(g('mSOL').history.status, 'unavailable'); assert.ok(g('mSOL').history.reason); assert.ok(isNum(g('mSOL').spread.coreMedianBps));
   assert.equal(g('SPYx').history.status, 'unavailable'); assert.ok(isNum(g('SPYx').spread.coreMedianBps)); assert.equal(g('SPYx').status, 'stress');
   for (const a of r.assets) assert.doesNotMatch(JSON.stringify(a), /NaN|Infinity/);
-  assert.equal(g('PYUSD').status, 'ok');
+  assert.equal(g('PYUSD').status, 'watch');
   assert.equal(r.categories.find((c) => c.id === 'stable').unavailable, 1);
   assert.doesNotThrow(() => JSON.stringify(compactReport(r)));
 });

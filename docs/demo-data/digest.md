@@ -1,25 +1,24 @@
-# SPYx trades 104 bps above its market price on Solana DEXs; 9 of 11 tracked pegs are within 20 bps
+# SPYx trades 102 bps above its market price on Solana DEXs; 7 of 11 tracked pegs are within 20 bps
 
-*PegWatch Daily Digest, 2026-12-06. Data as of 2026-12-06 08:23 UTC (recorded snapshot). Data by CoinGecko API.*
+*PegWatch Daily Digest, 2026-12-14. Data as of 2026-12-14 03:31 UTC (recorded snapshot). Data by CoinGecko API.*
 
 ## Key numbers
 
-- **Widest DEX spread:** SPYx at +104.0 bps versus CoinGecko market price (liquidity-weighted median of 4 core pools, $2.56M deep).
-- **Tightest:** USDY at -1.4 bps.
-- **Largest intraday dislocation in 90 days:** USDY, -821.3 bps on 2026-09-22 (single-pool wick; its worst daily close was +81.9 bps).
-- **Most days off peg:** SPYx closed more than 20 bps from its reference on 60 of 89 days.
-- **Peg health now:** 9 OK, 1 WATCH, 1 STRESS across 11 assets.
+- **Widest DEX spread:** SPYx at +101.6 bps versus CoinGecko market price (liquidity-weighted median of 4 core pools, $2.54M deep).
+- **Tightest:** USDS at +2.1 bps.
+- **Largest intraday dislocation in 90 days:** USDY, -827.4 bps on 2026-09-22 (single-pool wick; its worst daily close was +76.0 bps).
+- **Most days off peg:** SPYx closed more than 20 bps from its reference on 63 of 89 days.
+- **Peg health now:** 7 OK, 3 WATCH, 1 STRESS across 11 assets.
 
 ## Stress day: 2026-12-04
 
-6 tracked assets had one of their three worst days of the window on 2026-12-04:
+5 tracked assets had one of their three worst days of the window on 2026-12-04:
 
-- mSOL: peak -397.2 bps, daily close -25.0 bps
-- jupSOL: peak -390.9 bps, daily close -20.9 bps
+- mSOL: peak -393.8 bps, daily close -21.5 bps
+- jupSOL: peak -389.9 bps, daily close -19.8 bps
 - PYUSD: peak +345.6 bps, daily close +22.1 bps
 - USDS: peak +344.1 bps, daily close -16.5 bps
-- jitoSOL: peak -134.1 bps, daily close -13.3 bps
-- SPYx: peak +102.1 bps, daily close +102.1 bps
+- jitoSOL: peak -135.2 bps, daily close -14.4 bps
 
 The gap between peak and close is the story: intraday dislocations were deep, but most were arbitraged back by the daily close.
 
@@ -29,9 +28,9 @@ The gap between peak and close is the story: intraday dislocations were deep, bu
 
 | Asset | Status | Spread now | Core liq. | Max close dev. (90d) | Max wick (90d) | Days > 20 bps |
 |---|---|---|---|---|---|---|
-| SPYx | STRESS | +104.0 bps | $2.56M | +111.5 bps (2026-12-01) | not compared | 60 of 89 |
-| TSLAx | OK | -7.8 bps | $2.52M | -60.5 bps (2026-11-06) | not compared | 49 of 89 |
-| NVDAx | WATCH | +44.8 bps | $2.70M | +57.6 bps (2026-09-17) | not compared | 52 of 89 |
+| SPYx | STRESS | +101.6 bps | $2.54M | +113.0 bps (2026-12-10) | not compared | 63 of 89 |
+| TSLAx | OK | +12.2 bps | $2.35M | +63.8 bps (2026-12-08) | not compared | 49 of 89 |
+| NVDAx | WATCH | +32.0 bps | $2.67M | +57.6 bps (2026-09-17) | not compared | 52 of 89 |
 
 ## Solana LSTs
 
@@ -39,10 +38,10 @@ The gap between peak and close is the story: intraday dislocations were deep, bu
 
 | Asset | Status | Spread now | Core liq. | Max close dev. (90d) | Max wick (90d) | Days > 20 bps |
 |---|---|---|---|---|---|---|
-| jitoSOL | OK | +11.2 bps | $6.36M | -14.9 bps (2026-10-29) | +144.1 bps (2026-11-02) | 0 of 89 |
-| mSOL | OK | +13.3 bps | $1.78M | -25.0 bps (2026-12-04) | -397.2 bps (2026-12-04) | 1 of 89 |
-| bSOL | OK | +10.9 bps | $583K | -9.9 bps (2026-12-04) | +100.6 bps (2026-11-14) | 0 of 89 |
-| jupSOL | OK | +8.7 bps | $95K | +209.4 bps (2026-09-19) | -390.9 bps (2026-12-04) | 2 of 89 |
+| jitoSOL | OK | +4.9 bps | $6.08M | -14.8 bps (2026-10-29) | +144.2 bps (2026-11-02) | 0 of 89 |
+| mSOL | OK | +2.7 bps | $1.52M | -21.5 bps (2026-12-04) | -393.8 bps (2026-12-04) | 1 of 89 |
+| bSOL | OK | +3.2 bps | $557K | -10.3 bps (2026-12-04) | +100.3 bps (2026-11-14) | 0 of 89 |
+| jupSOL | OK | +3.1 bps | $164K | +209.0 bps (2026-09-19) | -389.9 bps (2026-12-04) | 1 of 89 |
 
 ## Stablecoins
 
@@ -50,14 +49,14 @@ The gap between peak and close is the story: intraday dislocations were deep, bu
 
 | Asset | Status | Spread now | Core liq. | Max close dev. (90d) | Max wick (90d) | Days > 20 bps |
 |---|---|---|---|---|---|---|
-| PYUSD | OK | -5.0 bps | $16.25M | -46.5 bps (2026-10-01) | +373.8 bps (2026-10-17) | 36 of 89 |
-| USDS | OK | -10.5 bps | $674K | -51.4 bps (2026-10-22) | +344.1 bps (2026-12-04) | 47 of 89 |
-| USDY | OK | -1.4 bps | $2.93M | +81.9 bps (2026-09-29) | -821.3 bps (2026-09-22) | 49 of 89 |
-| EURC | OK | -13.8 bps | $412K | -62.8 bps (2026-10-30) | not compared | 37 of 89 |
+| PYUSD | WATCH | +23.1 bps | $15.75M | +52.9 bps (2026-12-07) | +373.8 bps (2026-10-17) | 31 of 89 |
+| USDS | OK | +2.1 bps | $621K | -51.4 bps (2026-10-22) | +344.1 bps (2026-12-04) | 43 of 89 |
+| USDY | WATCH | +8.0 bps | $2.94M | +76.0 bps (2026-09-29) | -827.4 bps (2026-09-22) | 44 of 89 |
+| EURC | OK | -4.3 bps | $446K | -62.8 bps (2026-10-30) | not compared | 35 of 89 |
 
 ## Why the pool filter matters
 
-USDS: a naive liquidity-weighted median over every listed pool reads -33.0 bps. Restricted to core pools (direct quote, at least $100K, at least 2% of direct liquidity) it reads -10.5 bps. 10 indirect and 9 thin pools are excluded from the headline.
+USDS: a naive liquidity-weighted median over every listed pool reads -33.0 bps. Restricted to core pools (direct quote, at least $100K, at least 2% of direct liquidity) it reads +2.1 bps. 10 indirect and 9 thin pools are excluded from the headline.
 
 ## Methodology
 
@@ -89,6 +88,6 @@ USDS: a naive liquidity-weighted median over every listed pool reads -33.0 bps. 
 - **USDY**: [token on Solscan](https://solscan.io/token/A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6), [CoinGecko](https://www.coingecko.com/en/coins/ondo-us-dollar-yield); pools `/onchain/networks/solana/tokens/A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6/pools`; history `/onchain/networks/solana/pools/AGXrswVDRoUf62UX9voTXv6TCGw6fBUEwDpyUd9YdZfD/ohlcv/day` ([GeckoTerminal](https://www.geckoterminal.com/solana/pools/AGXrswVDRoUf62UX9voTXv6TCGw6fBUEwDpyUd9YdZfD), [Solscan](https://solscan.io/account/AGXrswVDRoUf62UX9voTXv6TCGw6fBUEwDpyUd9YdZfD))
 - **EURC**: [token on Solscan](https://solscan.io/token/HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr), [CoinGecko](https://www.coingecko.com/en/coins/euro-coin); pools `/onchain/networks/solana/tokens/HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr/pools`; history `/onchain/networks/solana/pools/ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i/ohlcv/day` ([GeckoTerminal](https://www.geckoterminal.com/solana/pools/ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i), [Solscan](https://solscan.io/account/ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i))
 
-All figures come from the CoinGecko API (market data and on-chain DEX data), fetched 2026-12-06 08:23 UTC. Analytics only, not financial advice.
+All figures come from the CoinGecko API (market data and on-chain DEX data), fetched 2026-12-14 03:31 UTC. Analytics only, not financial advice.
 
 **Data by CoinGecko API** · generated by PegWatch

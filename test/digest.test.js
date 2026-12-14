@@ -25,13 +25,13 @@ function assertWellFormedXml(xml) {
 }
 
 test('digest: headline and article are built from the report numbers', () => {
-  assert.equal(d.date, '2026-12-06');
-  assert.match(d.headline, /SPYx trades 104 bps above/);
+  assert.equal(d.date, '2026-12-14');
+  assert.match(d.headline, /SPYx trades 102 bps above/);
   assert.ok(d.markdown.startsWith(`# ${d.headline}`));
   for (const a of report.assets) assert.ok(d.markdown.includes(`| ${a.symbol} |`), a.symbol);
   for (const h of ['## Key numbers', '## Tokenized Stocks', '## Solana LSTs', '## Stablecoins', '## Methodology', '## Stress day: 2026-12-04']) assert.ok(d.markdown.includes(h), h);
   assert.ok(d.markdown.includes('Data by CoinGecko API'));
-  assert.ok(d.markdown.includes('mSOL: peak -397.2 bps, daily close -25.0 bps'));
+  assert.ok(d.markdown.includes('mSOL: peak -393.8 bps, daily close -21.5 bps'));
   assert.ok(d.markdown.includes('https://solscan.io/token/'));
   assert.doesNotMatch(d.markdown, /undefined|NaN|\[object/);
   assert.equal(headline(report), d.headline);

@@ -47,7 +47,7 @@ test('server: API routes', async () => {
     const a = await j('/api/asset/msol'); assert.equal(a.body.asset.symbol, 'mSOL'); assert.ok(a.body.asset.history.series.length > 80); assert.ok(a.body.asset.pools.length > 0);
     assert.equal((await j('/api/asset/DOGE')).r.status, 404); assert.equal((await j('/api/nope')).r.status, 404);
     const dg = await j('/api/digest'); assert.ok(dg.body.markdown.length > 1000); assert.ok(dg.body.thread.length >= 5);
-    const md = await fetch(base + '/api/digest.md'); assert.match(md.headers.get('content-type'), /text\/markdown/); assert.match(md.headers.get('content-disposition'), /pegwatch-digest-2026-12-06\.md/);
+    const md = await fetch(base + '/api/digest.md'); assert.match(md.headers.get('content-type'), /text\/markdown/); assert.match(md.headers.get('content-disposition'), /pegwatch-digest-2026-12-14\.md/);
     const svg = await fetch(base + '/api/card.svg'); assert.match(svg.headers.get('content-type'), /image\/svg\+xml/); assert.ok((await svg.text()).includes('<svg'));
     assert.equal((await fetch(base + '/api/report', { method: 'POST' })).status, 405);
   });
